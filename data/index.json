@@ -1,0 +1,44 @@
+{
+  "schema_version": "plykit-awesome-prompts-v1",
+  "repo_name": "awesome-seed-audio-1-5-prompts",
+  "model_slug": "seed-audio-1-5",
+  "official_model_name": "ByteDance Seed Audio 1.5",
+  "official_maker": "ByteDance",
+  "canonical_url": "https://plykit.ai/seed-audio-1-5",
+  "modes": [
+    "text-to-audio",
+    "stem-separation"
+  ],
+  "credit_summary_en": "Configured rates: 40 credits per 500 characters for text to audio; 28 credits per started minute for stem separation. Check live upfront credit quotes in the Plykit composer before submitting; technical or safety-check failures auto-refund 100%.",
+  "prompt_count": 4,
+  "prompts": [
+    {
+      "id": "station-dialogue",
+      "title_en": "Layer dialogue and rain",
+      "title_zh": "雨中双人对白",
+      "mode": "quick-start",
+      "file": "prompts/station-dialogue.md"
+    },
+    {
+      "id": "cafe-order",
+      "title_en": "Sequence ambient sounds",
+      "title_zh": "安排环境声顺序",
+      "mode": "quick-start",
+      "file": "prompts/cafe-order.md"
+    },
+    {
+      "id": "museum-guide",
+      "title_en": "Plan a narration test",
+      "title_zh": "设计旁白对照",
+      "mode": "quick-start",
+      "file": "prompts/museum-guide.md"
+    },
+    {
+      "id": "vocal-snare",
+      "title_en": "Describe target stems",
+      "title_zh": "指定分离目标",
+      "mode": "quick-start",
+      "file": "prompts/vocal-snare.md"
+    }
+  ]
+}
